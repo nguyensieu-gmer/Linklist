@@ -62,6 +62,16 @@ class LinkedList {
     }
     return !temp ? undefined : temp.data;
   }
+  pop() {
+    if (!this.head) return undefined;
+    this.shrinkSize();
+    const value = this.head.data;
+    this.head = this.head.next;
+    if (!this.head) {
+      this.tail = this.head;
+    }
+    return value;
+  }
 }
 
 export { LinkedList };
