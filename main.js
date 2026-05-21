@@ -53,6 +53,15 @@ class LinkedList {
     if (!this.tail) return undefined;
     return this.tail.data;
   }
+  at(index) {
+    if (!this.head) return undefined;
+    let temp = this.head;
+    for (let i = 0; i < index; i++) {
+      if (!temp) break;
+      temp = temp.next;
+    }
+    return !temp ? undefined : temp.data;
+  }
 }
 
 export { LinkedList };
