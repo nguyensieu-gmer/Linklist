@@ -22,3 +22,11 @@ test("prepend", () => {
   expect(sl.head.data).toBe(2);
   expect(sl.tail.data).toBe(2);
 });
+
+test("append", () => {
+  sl.append(1);
+  sl.append(0);
+  expect(sl.getSize()).toBe(2);
+  expect(sl.head.data).toBe(1);
+  expect(sl.tail.data).toBe(0);
+});
