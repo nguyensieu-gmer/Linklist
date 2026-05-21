@@ -72,6 +72,17 @@ class LinkedList {
     }
     return value;
   }
+  contains(value) {
+    if (!this.head) return false;
+    let temp = this.head;
+    while (temp) {
+      if (temp.data === value) {
+        return true;
+      }
+      temp = temp.next;
+    }
+    return false;
+  }
 }
 
 export { LinkedList };
