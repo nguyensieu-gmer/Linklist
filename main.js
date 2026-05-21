@@ -51,7 +51,7 @@ class LinkedList {
   }
   getTail() {
     if (!this.tail) return undefined;
-    return this.head.data;
+    return this.tail.data;
   }
 }
 

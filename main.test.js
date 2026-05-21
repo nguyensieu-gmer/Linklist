@@ -41,3 +41,14 @@ describe("test get head function", () => {
     expect(sl.getHead()).toBe(undefined);
   });
 });
+
+describe("test get tail function", () => {
+  test("test with 2 item list", () => {
+    sl.append(0);
+    sl.prepend(10);
+    expect(sl.getTail()).toBe(0);
+  });
+  test("test with empty list", () => {
+    expect(sl.getTail()).toBe(undefined);
+  });
+});
