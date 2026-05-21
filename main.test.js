@@ -1,0 +1,24 @@
+import { LinkedList } from "./main";
+
+let sl;
+
+beforeEach(() => {
+  sl = new LinkedList();
+  console.log("init and reset LinkedList into sl");
+});
+afterEach(() => {
+  sl = undefined;
+});
+
+test("init", () => {
+  expect(sl.getSize()).toBe(0);
+  expect(sl.head).toBe(null);
+  expect(sl.tail).toBe(null);
+});
+
+test("prepend", () => {
+  sl.prepend(2);
+  expect(sl.getSize()).toBe(1);
+  expect(sl.head.data).toBe(2);
+  expect(sl.tail.data).toBe(2);
+});
