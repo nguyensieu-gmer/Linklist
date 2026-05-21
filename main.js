@@ -49,10 +49,10 @@ class LinkedList {
     if (!this.head) return undefined;
     return this.head.data;
   }
-  //   getTail(){
-  //     if (!this.tail) return undefined;
-  //     return this.head.
-  //   }
+  getTail() {
+    if (!this.tail) return undefined;
+    return this.head.data;
+  }
 }
 
 export { LinkedList };
