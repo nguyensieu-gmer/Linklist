@@ -45,6 +45,10 @@ class LinkedList {
   getSize() {
     return this.size;
   }
+  getHead() {
+    if (!this.head) return undefined;
+    return this.head.data;
+  }
 }
 
 export { LinkedList };
