@@ -30,3 +30,9 @@ test("append", () => {
   expect(sl.head.data).toBe(1);
   expect(sl.tail.data).toBe(0);
 });
+
+test("get head", () => {
+  sl.append(1);
+  sl.prepend(0);
+  expect(sl.getHead()).toBe(0);
+});
