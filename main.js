@@ -83,6 +83,19 @@ class LinkedList {
     }
     return false;
   }
+  findIndex(value) {
+    if (!this.head) return -1;
+    let index = 0;
+    let temp = this.head;
+    while (temp) {
+      if (temp.data === value) {
+        return index;
+      }
+      index += 1;
+      temp = temp.next;
+    }
+    return -1;
+  }
 }
 
 export { LinkedList };
