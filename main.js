@@ -129,6 +129,22 @@ class LinkedList {
       this.head = temp.next;
     }
   }
+  removeAt(index) {
+    if (index < 0 || index >= this.getSize())
+      throw RangeError("index out of bound");
+    let temp = new Node(0, this.head);
+    for (let i = 0; i < index; i++) {
+      temp = temp.next;
+    }
+    if (temp.next === this.head) {
+      this.head = this.head.next;
+    }
+    if (temp.next === this.tail) {
+      this.tail = temp;
+    }
+    temp.next = temp.next.next;
+    this.shrinkSize();
+  }
 }
 
 export { LinkedList };
