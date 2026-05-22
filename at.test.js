@@ -36,3 +36,9 @@ test("test with out of bound", () => {
   sl.append(0);
   expect(sl.at(10)).toBe(undefined);
 });
+
+test("with negative index", () => {
+  sl.append(1);
+  sl.append(0);
+  expect(sl.at(-1)).toBe(undefined);
+});

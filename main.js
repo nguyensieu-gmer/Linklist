@@ -54,7 +54,7 @@ class LinkedList {
     return this.tail.data;
   }
   at(index) {
-    if (!this.head) return undefined;
+    if (!this.head || index < 0) return undefined;
     let temp = this.head;
     for (let i = 0; i < index; i++) {
       if (!temp) break;
