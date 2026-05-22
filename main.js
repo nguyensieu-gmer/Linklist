@@ -96,6 +96,19 @@ class LinkedList {
     }
     return -1;
   }
+  toString() {
+    let newString = "";
+    if (!this.head) return newString;
+    let temp = this.head;
+    while (temp) {
+      const element = `( ${temp.data} ) -> `;
+      newString += element;
+      temp = temp.next;
+    }
+
+    newString += "null";
+    return newString;
+  }
 }
 
 export { LinkedList };
