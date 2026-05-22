@@ -109,6 +109,26 @@ class LinkedList {
     newString += "null";
     return newString;
   }
+  insertAt(index, ...values) {
+    if (index < 0 || index > this.getSize())
+      throw RangeError("index out of range");
+    if (values.length === 0) return;
+    let temp = new Node(0, this.head);
+    for (let i = 0; i < index; i++) {
+      temp = temp.next;
+    }
+    for (let i = values.length - 1; i >= 0; i--) {
+      const newNode = new Node(values[i], temp.next);
+      if (temp.next === null) {
+        this.tail = newNode;
+      }
+      temp.next = newNode;
+      this.growSize();
+    }
+    if (index === 0) {
+      this.head = temp.next;
+    }
+  }
 }
 
 export { LinkedList };
